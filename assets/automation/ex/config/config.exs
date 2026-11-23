@@ -23,9 +23,8 @@ config :playwright, :test,
   ignore_https_errors: true,
   action_timeout: 15_000,
   trace: if(protect_secrets?, do: :off, else: :on),
-  screenshot: if(protect_secrets?, do: :off, else: :on)
-
-config :playwright, :expect, timeout: 10_000
+  screenshot: if(protect_secrets?, do: :off, else: :on),
+  expect: [timeout: 10_000]
 
 # playwright_ex logs every API call (pw:api) at :debug.
 config :logger, level: :warning
