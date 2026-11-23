@@ -1,0 +1,3 @@
+%{
+  "playwright": {:hex, :playwright_ex, "1.65.0-rc.4", "be9390181664ad361880c5da24771b0ea524add332c10cad1c9b0da9ed2e33ae", [:mix], [], "hexpm", "7505d4ba8260bc88c096f4a8c538d21639d7d71a7166f8d6e0afade506b569cc"},
+}
